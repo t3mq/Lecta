@@ -1,0 +1,13 @@
+# Noyau d'IA et calcul matriciel
+torch
+numpy
+
+# Extraction de données PDF
+pypdf
+
+# Utilitaires (si tu veux afficher des barres de progression ou des graphiques)
+tqdm
+matplotlib
+
+# Optionnel : Si tu veux améliorer ton tokenizer plus tard
+sentence-transformers
